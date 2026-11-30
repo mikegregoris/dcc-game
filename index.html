@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!-- This line makes the game fit nicely on phone screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#1b1f3a">
+  <title>DCC Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- The score shown at the top of the screen -->
+  <div id="hud">
+    <span id="score">Stars: 0</span>
+    <span id="best">Best: 0</span>
+  </div>
+
+  <!-- The "canvas" is the drawing area where the whole game appears -->
+  <canvas id="game"></canvas>
+
+  <!-- Start screen, hidden once you press play -->
+  <div id="start-screen">
+    <h1>DCC Game</h1>
+    <p>Collect the stars before time runs out!</p>
+    <p class="hint">Computer: arrow keys or WASD<br>Phone: drag your finger anywhere</p>
+    <button id="play-button">Play</button>
+  </div>
+
+  <!-- All the game code lives in game.js -->
+  <script src="game.js"></script>
+</body>
+</html>
